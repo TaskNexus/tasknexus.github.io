@@ -10,7 +10,6 @@
 | [TaskNexus/tasknexus-backend-rs](https://github.com/TaskNexus/tasknexus-backend-rs) | `main` | Rust / Axum / SQLx / NATS / Wasmi | 纯 Rust 核心宿主引擎 `engine-rs`、内置数据库迁移与 `tasknexus-plugin-sdk` |
 | [TaskNexus/tasknexus-frontend](https://github.com/TaskNexus/tasknexus-frontend) | `main` | React 19 / Vite / Tailwind 4 / Flow | Web 可视化控制台、设计系统与 `@tasknexus/plugin-sdk` / `@tasknexus/vite-plugin` |
 | [TaskNexus/tasknexus-client-agent](https://github.com/TaskNexus/tasknexus-client-agent) | `main` | Rust / Tokio / WebSocket | 跨平台客户端执行代理（Windows / Linux / macOS） |
-| [TaskNexus/tasknexus-components](https://github.com/TaskNexus/tasknexus-components) | `main` | Python / Schema | 开源基础工作流组件集 |
 | [TaskNexus/tasknexus-plugin-registry](https://github.com/TaskNexus/tasknexus-plugin-registry) | `main` | JSON Index | 官方公开插件市场注册源索引（含各版本 SHA256 与依赖元数据） |
 | [TaskNexus/tasknexus.github.io](https://github.com/TaskNexus/tasknexus.github.io) | `main` | VitePress / Vue 3 | 本官方组织文档站（GitHub Pages 自动部署） |
 

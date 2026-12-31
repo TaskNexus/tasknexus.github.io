@@ -34,7 +34,7 @@
 
 ## 三、开源宿主扩展点准入红线
 
-为保证开源宿主仓库（`tasknexus-backend-rs`、`tasknexus-frontend`、`tasknexus-client-agent`、`tasknexus-components`）长期纯净与可演进，所有涉及宿主的扩展需求必须遵守以下准入规则：
+为保证开源宿主仓库（`tasknexus-backend-rs`、`tasknexus-frontend`、`tasknexus-client-agent`）长期纯净与可演进，所有涉及宿主的扩展需求必须遵守以下准入规则：
 
 1. **零插件耦合**：开源宿主源码中严禁出现具体插件 ID、插件专属业务名词或针对单个插件的条件特判（前端由 `node frontend/scripts/check-plugin-boundaries.mjs` 自动强制校验）。
 2. **通用扩展点准入四要件**：

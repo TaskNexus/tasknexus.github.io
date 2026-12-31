@@ -28,8 +28,10 @@ docker compose -f docker-compose.prod.yml up -d
 ## 方式二：从源码克隆与本地开发
 
 ```bash
-git clone --recurse-submodules https://github.com/TaskNexus/TaskNexus.git
+git clone https://github.com/TaskNexus/TaskNexus.git
 cd TaskNexus
+git clone https://github.com/TaskNexus/tasknexus-backend-rs.git backend_rs
+git clone https://github.com/TaskNexus/tasknexus-frontend.git frontend
 docker compose up -d
 ```
 

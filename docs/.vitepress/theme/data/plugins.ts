@@ -327,12 +327,4 @@ export const CORE_REPOSITORIES: CoreRepositoryItem[] = [
     url: 'https://github.com/TaskNexus/tasknexus-plugin-registry',
     docsLink: '/plugins/overview',
   },
-  {
-    name: 'TaskNexus/tasknexus-components',
-    label: '开源工作流组件集',
-    stack: 'Component Library · MIT',
-    description: '面向开源社区的标准基础工作流组件与扩展参考模板。',
-    url: 'https://github.com/TaskNexus/tasknexus-components',
-    docsLink: '/guide/workflow-engine',
-  },
 ];
