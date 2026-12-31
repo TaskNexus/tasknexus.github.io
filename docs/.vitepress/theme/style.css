@@ -1,0 +1,298 @@
+@font-face {
+  font-family: 'Google Sans Flex';
+  font-style: oblique 0deg 10deg;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/google-sans-flex/GoogleSansFlex-latin.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Google Sans Flex';
+  font-style: oblique 0deg 10deg;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/google-sans-flex/GoogleSansFlex-latin-ext.woff2') format('woff2');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Google Sans Code';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/google-sans-code/GoogleSansCode-latin.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Google Sans Code';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/google-sans-code/GoogleSansCode-latin-ext.woff2') format('woff2');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Google Sans Code';
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/google-sans-code/GoogleSansCode-latin-italic.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Google Sans Code';
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/google-sans-code/GoogleSansCode-latin-ext-italic.woff2') format('woff2');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+:root {
+  --vp-font-family-base:
+    'Google Sans Flex', 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans', Arial, sans-serif;
+  --vp-font-family-mono:
+    'Google Sans Code', 'Sarasa Mono SC', ui-monospace, SFMono-Regular, Menlo, Consolas,
+    'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', monospace;
+
+  --vp-c-brand-1: #0033ff;
+  --vp-c-brand-2: #002cde;
+  --vp-c-brand-3: #085afc;
+  --vp-c-brand-soft: rgb(0 51 255 / 0.08);
+
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f9fafb;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f2f4f7;
+
+  --vp-c-text-1: #101828;
+  --vp-c-text-2: #354052;
+  --vp-c-text-3: #676f83;
+
+  --vp-c-divider: rgb(16 24 40 / 0.08);
+  --vp-c-border: rgb(16 24 40 / 0.14);
+  --vp-c-gutter: rgb(16 24 40 / 0.06);
+
+  --vp-nav-bg-color: rgb(255 255 255 / 0.86);
+  --vp-sidebar-bg-color: #f9fafb;
+
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: #0033ff;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #002cde;
+  --vp-button-brand-active-bg: #0024b5;
+
+  --vp-custom-block-tip-border: rgb(0 51 255 / 0.22);
+  --vp-custom-block-tip-bg: rgb(0 51 255 / 0.05);
+  --vp-custom-block-tip-text: #101828;
+
+  --tn-canvas-bg: #f2f4f7;
+  --tn-canvas-dot: rgb(133 133 173 / 0.22);
+  --tn-card-bg: #ffffff;
+  --tn-card-bg-subtle: #fcfcfd;
+  --tn-card-border: rgb(16 24 40 / 0.09);
+  --tn-card-border-hover: rgb(0 51 255 / 0.34);
+  --tn-accent-glow: rgb(0 51 255 / 0.12);
+  --tn-badge-success-bg: rgb(23 178 106 / 0.1);
+  --tn-badge-success-text: #067647;
+  --tn-badge-warning-bg: rgb(247 144 9 / 0.1);
+  --tn-badge-warning-text: #b54708;
+  --tn-badge-violet-bg: rgb(122 90 248 / 0.1);
+  --tn-badge-violet-text: #5925dc;
+  --tn-shadow-card: 0 1px 2px rgb(9 9 11 / 0.04), 0 6px 20px -8px rgb(9 9 11 / 0.08);
+  --tn-shadow-elevated: 0 12px 32px -12px rgb(9 9 11 / 0.14), 0 2px 6px -2px rgb(9 9 11 / 0.06);
+}
+
+.dark {
+  --vp-c-brand-1: #6694ff;
+  --vp-c-brand-2: #3072ff;
+  --vp-c-brand-3: #085afc;
+  --vp-c-brand-soft: rgb(8 90 252 / 0.16);
+
+  --vp-c-bg: #1d1d20;
+  --vp-c-bg-alt: #222225;
+  --vp-c-bg-elv: #27272b;
+  --vp-c-bg-soft: #222225;
+
+  --vp-c-text-1: #fbfbfc;
+  --vp-c-text-2: #d9d9de;
+  --vp-c-text-3: rgb(200 206 218 / 0.65);
+
+  --vp-c-divider: rgb(200 206 218 / 0.14);
+  --vp-c-border: rgb(200 206 218 / 0.2);
+  --vp-c-gutter: rgb(24 24 27 / 0.9);
+
+  --vp-nav-bg-color: rgb(29 29 32 / 0.86);
+  --vp-sidebar-bg-color: #1a1a1d;
+
+  --vp-button-brand-bg: #085afc;
+  --vp-button-brand-hover-bg: #3072ff;
+  --vp-button-brand-active-bg: #1d62ff;
+
+  --vp-custom-block-tip-border: rgb(102 148 255 / 0.28);
+  --vp-custom-block-tip-bg: rgb(8 90 252 / 0.1);
+  --vp-custom-block-tip-text: #fbfbfc;
+
+  --tn-canvas-bg: #18181b;
+  --tn-canvas-dot: rgb(133 133 173 / 0.16);
+  --tn-card-bg: #222225;
+  --tn-card-bg-subtle: #27272b;
+  --tn-card-border: rgb(200 206 218 / 0.13);
+  --tn-card-border-hover: rgb(102 148 255 / 0.45);
+  --tn-accent-glow: rgb(48 114 255 / 0.2);
+  --tn-badge-success-bg: rgb(23 178 106 / 0.16);
+  --tn-badge-success-text: #47cd89;
+  --tn-badge-warning-bg: rgb(247 144 9 / 0.16);
+  --tn-badge-warning-text: #fdb022;
+  --tn-badge-violet-bg: rgb(122 90 248 / 0.16);
+  --tn-badge-violet-text: #a48afb;
+  --tn-shadow-card: 0 2px 8px rgb(0 0 0 / 0.22), 0 12px 28px -12px rgb(0 0 0 / 0.35);
+  --tn-shadow-elevated: 0 16px 40px -12px rgb(0 0 0 / 0.55), 0 4px 10px -2px rgb(0 0 0 / 0.3);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.VPNavBar {
+  backdrop-filter: blur(12px);
+}
+
+.VPNavBarTitle .logo {
+  height: 26px;
+  width: 26px;
+}
+
+.VPNavBarTitle .title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.VPSidebarItem.is-active > .item .link {
+  font-weight: 600;
+}
+
+.vp-doc h1 {
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.vp-doc h2 {
+  letter-spacing: -0.015em;
+  border-top-color: var(--vp-c-divider);
+}
+
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vp-doc th {
+  white-space: nowrap;
+}
+
+.vp-doc .mermaid {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--tn-card-bg-subtle);
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.vp-doc .mermaid p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.tn-page {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.tn-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.tn-section {
+  padding: 72px 0;
+}
+
+.tn-section-header {
+  max-width: 680px;
+  margin-bottom: 40px;
+}
+
+.tn-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 20%, transparent);
+  margin-bottom: 14px;
+}
+
+.tn-section-title {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--vp-c-text-1);
+}
+
+.tn-section-desc {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+}
+
+@media (max-width: 768px) {
+  .tn-container {
+    padding: 0 16px;
+  }
+
+  .tn-section {
+    padding: 48px 0;
+  }
+}
